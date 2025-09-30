@@ -4,7 +4,7 @@ The voltage will be detected by an ADC that will send the digital output to a Ra
 Any detected voltage coming from the motor will trigger the raspberry pi to turn on an LED connected through GPIO.
 The purpose of this project is to gain experience with GPIO and ADC control and SPI communication in embedded Linux devices and to tie in with another course I recently took (Wind Turbine Sensors).
 
-![Block Diagram](./images/screenshot.png)
+![Block Diagram](https://github.com/cu-ecen-aeld/final-project-mcook12/blob/main/images/screenshot.png)
 
 # Target Build System
 This project will use Buildroot.
