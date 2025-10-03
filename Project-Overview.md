@@ -34,5 +34,5 @@ Application code will be hosted in a repository at [Application](https://github.
 Michael Cook
 
 # Schedule Page
-[Schedule](https://github.com/users/mcook12/projects/1)
+[Schedule](https://github.com/users/mcook12/projects/1/views/1)
                                                                                                                                                                                                                        
