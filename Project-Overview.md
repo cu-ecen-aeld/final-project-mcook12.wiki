@@ -14,7 +14,7 @@ I plan to create this project using a Raspberry pi 3 B+ that I provided and is s
 Additionally I will use a 1.5-6V DC motor, ADS1015 ADC, LED and resistor.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+Used for I2C driver reference guide. (https://docs.kernel.org/i2c/writing-clients.html) (https://docs.kernel.org/i2c/dev-interface.html)
 
 # Previously Discussed Content
 Will be referencing material from previous buildroot assignment as well as character device driver to form the new driver for the ADC.
