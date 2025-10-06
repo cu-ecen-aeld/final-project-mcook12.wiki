@@ -14,7 +14,9 @@ I plan to create this project using a Raspberry pi 3 B+ that I provided and is s
 Additionally I will use a 1.5-6V DC motor, ADS1015 ADC, LED and resistor.
 
 # Open Source Projects Used
-Used for I2C driver reference guide. (https://docs.kernel.org/i2c/writing-clients.html) (https://docs.kernel.org/i2c/dev-interface.html)
+* Used for I2C driver reference guide. (https://docs.kernel.org/i2c/writing-clients.html) (https://docs.kernel.org/i2c/dev-interface.html)
+* I2C-tools
+* libgpiod
 
 # Previously Discussed Content
 Will be referencing material from previous buildroot assignment as well as character device driver to form the new driver for the ADC.
@@ -23,7 +25,7 @@ Will be referencing material from previous buildroot assignment as well as chara
 Using I2C as well as GPIO to communicate with ADC and send power to LED.
 
 # Shared Material
-Will be using some of the previously made character driver to create new ADC driver.
+N/A
 
 # Source Code Organization
 Buildroot Repository will be hosted at [Buildroot](https://github.com/cu-ecen-aeld/final-project-mcook12)
