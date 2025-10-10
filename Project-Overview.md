@@ -16,7 +16,7 @@ Additionally I will use a 1.5-6V DC motor, ADS1015 ADC, LED and resistor.
 # Open Source Projects Used
 * Used for I2C driver reference guide. (https://docs.kernel.org/i2c/writing-clients.html) (https://docs.kernel.org/i2c/dev-interface.html)
 * I2C-tools
-* libgpiod
+* libgpiod. [Reference1](https://libgpiod.readthedocs.io/en/latest/core_chips.html) [Reference2](https://wiki.friendlyelec.com/wiki/index.php/GPIO_Programming:_Using_the_libgpiod_Library)
 
 # Previously Discussed Content
 Will be referencing material from previous buildroot assignment as well as character device driver to form the new driver for the ADC.
