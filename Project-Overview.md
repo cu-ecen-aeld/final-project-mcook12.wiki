@@ -19,10 +19,12 @@ Additionally I will use a 1.5-6V DC motor, ADS1015 ADC, LED and resistor.
 * libgpiod. [Reference1](https://libgpiod.readthedocs.io/en/latest/core_chips.html) [Reference2](https://wiki.friendlyelec.com/wiki/index.php/GPIO_Programming:_Using_the_libgpiod_Library)
 
 # Previously Discussed Content
-Will be referencing material from previous buildroot assignment as well as character device driver to form the new driver for the ADC.
+* Will be referencing material from previous buildroot assignment as well as character device driver.
+* Referencing previously covered material to initialize I2C module in rootfs init directory.
 
 # New Content
-Using I2C as well as GPIO to communicate with ADC and send power to LED.
+* Using I2C as well as GPIO to communicate with ADC and send power to LED.
+* Sending configuration to ADC through I2C to set sampling mode/rate and gain.
 
 # Shared Material
 N/A
