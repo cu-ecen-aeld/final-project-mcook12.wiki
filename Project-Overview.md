@@ -39,4 +39,7 @@ Michael Cook
 
 # Schedule Page
 [Schedule](https://github.com/users/mcook12/projects/1/views/1)
+
+#Video Page
+[Video](https://github.com/cu-ecen-aeld/final-project-mcook12/wiki/Michael's-Final-Project-Video)
                                                                                                                                                                                                                        
